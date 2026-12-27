@@ -523,7 +523,7 @@ window.SESSION_DATA = {
  {
   "group_id": "03",
   "label": "리서치와 출처 확인",
-  "time": "11:45 ~ 12:35",
+  "time": "11:40 ~ 12:30",
   "product": "공식 원문 대조",
   "icon": "check",
   "warning": "",
@@ -691,7 +691,7 @@ window.SESSION_DATA = {
  {
   "group_id": "04",
   "label": "요구사항 정의",
-  "time": "12:35 ~ 14:25",
+  "time": "13:30 ~ 14:20",
   "product": "요구사항 정의서",
   "icon": "actions",
   "warning": "",
@@ -755,7 +755,7 @@ window.SESSION_DATA = {
  {
   "group_id": "05",
   "label": "평가 질문과 합격선",
-  "time": "14:35 ~ 15:25",
+  "time": "14:30 ~ 15:20",
   "product": "평가 질문 20개",
   "icon": "shield",
   "warning": "",
